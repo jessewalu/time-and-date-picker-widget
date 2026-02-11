@@ -1,16 +1,20 @@
-# time_date_picker_demo
+# Time & Date Picker Widget Demo
 
-A new Flutter project.
+A simple Flutter demo app that showcases how to use the **DatePicker** and **TimePicker** widgets in a real-world appointment scheduling scenario.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Demo Use Case
 
-A few resources to get you started if this is your first Flutter project:
+This app simulates an **appointment booking system**, where a user selects a preferred **date and time** for an appointment using Flutter’s built-in picker widgets.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/jessewalu/time-and-date-picker-widget.git
+
+## WIDGET SCREENSHOT
+![alt text](widget_screenshot.png)
